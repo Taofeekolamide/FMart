@@ -1,0 +1,19 @@
+
+<Project>
+  <PropertyGroup>
+    <!-- Use modern C# features -->
+    <LangVersion>latest</LangVersion>
+
+    <!-- Enable nullable reference type analysis -->
+    <Nullable>enable</Nullable>
+
+    <!-- Automatically include common namespaces -->
+    <ImplicitUsings>enable</ImplicitUsings>
+
+    <!-- Treat compiler warnings seriously -->
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+
+    <!-- Ensure consistent builds -->
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+</Project>

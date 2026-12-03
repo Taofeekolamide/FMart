@@ -1,0 +1,37 @@
+
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local development configuration
+appsettings.Development.json
+
+# Logs
+*.log
+
+# Test results
+TestResults/
+
+# Node dependencies and builds
+node_modules/
+dist/
+
+# OS files
+.DS_Store
+Thumbs.db~
