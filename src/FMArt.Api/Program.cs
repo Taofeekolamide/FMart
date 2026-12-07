@@ -1,7 +1,11 @@
+using FMart.Application;
 using FMart.Infrastructure;
 using FMart.Infrastructure.Persistence;
 
 var builder = WebApplication.CreateBuilder(args);
+
+// Register application services
+builder.Services.AddApplication();
 
 // Database configuration
 builder.Services.AddInfrastructure(builder.Configuration);

@@ -1,4 +1,7 @@
+using FMart.Application.Common.Interfaces;
 using FMart.Infrastructure.Persistence;
+using FMart.Infrastructure.Persistence.Repositories;
+using FMart.Infrastructure.Services;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
@@ -14,6 +17,14 @@ public static class DependencyInjection
         );
 
         services.AddScoped<DatabaseConnectionChecker>();
+
+        services.AddScoped<IUserRepository, UserRepository>();
+
+        services.AddScoped<ICustomerProfileRepository, CustomerProfileRepository>();
+
+        services.AddScoped<IUnitOfWork, UnitOfWork>();
+
+        services.AddScoped<IPasswordHasher, UserPasswordHasher>();
 
         return services;
     }
